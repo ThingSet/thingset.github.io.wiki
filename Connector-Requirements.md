@@ -1,0 +1,11 @@
+- Voltage rating < 60V, Current rating 20 A (t.b.d.)
+- Simple and reliable design (ideally free and open)
+- High number of mating cycles
+- Communication interface
+- Hot-plugging protection (arc prevention)
+  - Mechanical (lock) or electrical (pilot contact or capacitive sensing)
+- Load switching (wall side)
+  - Small discharge current (e.g. 200 mA) without communication
+  - Full power only after communication is established
+  - No charging w/o communication allowed
+- Possibility for compatible sealed (outdoor) version
